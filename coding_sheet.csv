@@ -1,0 +1,19 @@
+ref,study,task,expert_in_evaluation,levels_used,highest_level,status,deferral_system,method_type
+3,Hemmer et al. 2023,CIFAR-100; NIH chest X-ray,Synthetic experts on CIFAR; real radiologist predictions on chest X-ray,L1+L2,L2,Confirmed,yes,deferral
+5,Dvijotham et al. 2023,TB triage (one arm of a two-task study),Retrospective clinician opinions in a hypothetical workflow,L2,L2,Confirmed,yes,deferral
+7,Sun et al. 2026,Chest X-ray (Collab-CXR; CheXpert; VinDr-CXR),Real human reader annotations; AI-guided human simulated on CheXpert and VinDr-CXR,L1+L2,L2,Confirmed,yes,deferral (with guidance)
+8,Strong et al. 2026,Multi-label medical imaging,Real-reader and controlled-expert benchmarks,L1+L2,L2,Confirmed,yes,deferral
+9,Murali et al. 2026,Intraoperative ischemia (EEG),Labels from five expert neurophysiologists and four novices,L2,L2,Confirmed,yes,deferral
+14,Wang et al. 2025,Endometriosis (MRI),Multi-rater clinician labels; clinician and AI predictions combined,L2,L2,Confirmed,yes,fusion
+28,Popat and Ive 2023,Mental health diagnosis from language,Referral to a human expert using discrepancy among real expert annotations,L2,L2,Confirmed,yes,deferral (referral)
+15,Zhao et al. 2025,Pediatric consultation (text); diabetic retinopathy,Synthetic doctor predictions (consultation); real ophthalmologist predictions (retinopathy),L1+L2,L2,Confirmed,yes,fusion
+26,Zhang et al. 2026,Multi-label chest X-ray,Real human annotations without recorded confidence; confidence estimated,L2,L2,Confirmed,yes,fusion
+19,Zhan 2026,Glaucoma (three cohorts),Real decisions from five ophthalmologists in one cohort; semi-synthetic or pseudo labels in two,L1+L2,L2,Confirmed,yes,deferral (multi-expert routing)
+25,Rajesh et al. 2026,Pediatric epilepsy prescribing from clinic notes,Physician prescriptions as reference; deferral judged by precision at a given coverage,L0,L0,Confirmed,yes,deferral (selective prediction)
+18,Wundram and Baumgartner 2025,Glaucoma (fundus images),No human modeled; deferral judged by model error,L0,L0,Confirmed,yes,deferral
+21,Liu et al. 2022,Pleural effusion; pneumothorax (MIMIC-CXR),F1 rises toward 1.0 as more cases are deferred (consistent with an oracle),L0,L0,Probable,yes,deferral
+20,Strong et al. 2025,Clinical text parsing with LLMs,Deferral judged by model accuracy on retained cases (L0); pilot with 20 biomedical researchers (not specialists in the task) reading 30 deferred reports with and without AI guidance (L3),L0+L3,L3,Confirmed; participants not clinicians,yes,deferral (guided)
+23,Chen et al. 2024,Lung disease diagnosis,"Real-world airspace-opacity data with limited human predictions; source implied by the dataset, not confirmed from full text",L2,L2,Probable,yes,deferral
+24,Joshi et al. 2022,Sequential medical decisions,Clinician policy simulated (Q-learning; epsilon-greedy) on synthetic and diabetes-simulator data; HIV case studies use policies estimated by Q-learning or specified by clinical collaborators,L1,L1,Confirmed,yes,deferral (sequential)
+6,Agarwal et al. 2023,Radiology diagnosis,227 radiologists in an experiment on retrospective cases,L3,L3,Confirmed,no,human-AI experiment
+27,Kim et al. 2024,Familial hypercholesterolemia screening,Primary care clinicians contacted about patients flagged by an ML algorithm in routine care; educational implementation study; all contacted clinicians deferred care to a cardiologist,L4,L4,Confirmed,no,implementation study
